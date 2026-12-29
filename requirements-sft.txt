@@ -1,0 +1,6 @@
+# SFT and CPO can share this environment. Install CUDA PyTorch first.
+-r requirements-cpo.txt
+accelerate==1.16.0
+datasets==4.4.1
+trl==0.24.0
+tensorboard>=2.14

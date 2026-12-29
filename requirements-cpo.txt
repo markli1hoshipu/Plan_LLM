@@ -1,0 +1,3 @@
+# Install a PyTorch build compatible with your GPU first.
+torch>=2.8
+transformers==4.57.3
